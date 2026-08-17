@@ -1,0 +1,5 @@
+{
+  "github.copilot.chat.codesearch.enabled": false,
+  "chat.editor.preferCopilotHarness": false,
+  "github.copilot.chat.copilotDebugCommand.enabled": false
+}
